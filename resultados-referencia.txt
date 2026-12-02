@@ -1,0 +1,23 @@
+Test 1 - LOC | xk = 386.0
+rxy          0.9544965741
+r^2          0.9110637100
+Tail Area    0.0000177517
+Beta 0       -22.5525327520
+Beta 1       1.7279324262
+yk           644.4293837639
+Range        230.0017197023
+UPI (70%)    874.4311034662
+LPI (70%)    414.4276640615
+
+Test 2 - Horas | xk = 386.0
+rxy          0.9333068981
+r^2          0.8710617661
+Tail Area    0.0000798203
+Beta 0       -4.0388815747
+Beta 1       0.1681266499
+yk           60.8580052796
+Range        27.5576474728
+UPI (70%)    88.4156527524
+LPI (70%)    33.3003578068
+
+Tests 3 y 4 pendientes: se requieren datos propios de programas 3-6 y proxy de 7A.
